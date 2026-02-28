@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E06B96;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C94B76;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#grad4)"/>
+  <text x="50%" y="50%" font-size="24" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="white" opacity="0.8">
+    SAP HANA Optimization
+  </text>
+  <path d="M80 180 L100 140 L120 160 L140 120 L160 150 L180 110 L200 140 L220 100" stroke="white" stroke-width="3" fill="none" opacity="0.5"/>
+  <circle cx="80" cy="180" r="4" fill="white" opacity="0.7"/>
+  <circle cx="200" cy="140" r="4" fill="white" opacity="0.7"/>
+  <circle cx="320" cy="80" r="4" fill="white" opacity="0.7"/>
+</svg>

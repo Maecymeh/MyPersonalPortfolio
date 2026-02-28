@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional IT portfolio showcasing projects, skills, and certifications. Experienced in networking, programming, and systems administration.">
+    <meta name="theme-color" content="#FFB6C1">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Your Name | IT Professional Portfolio">
+    <meta property="og:description" content="Showcasing IT projects, certifications, and professional experience.">
+    <meta property="og:image" content="https://yoursite.com/assets/images/og-image.png">
+    <meta property="og:url" content="https://yoursite.com">
+    
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Your Full Name",
+      "jobTitle": "IT Student / Junior Network Engineer",
+      "url": "https://yoursite.com",
+      "sameAs": [
+        "https://linkedin.com/in/yourprofile",
+        "https://github.com/yourprofile"
+      ]
+    }
+    </script>
+
+    <title>Your Name | IT Professional Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to Main Content Link for Accessibility -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="navbar-container">
+                <a href="#home" class="navbar-logo" aria-label="Home">
+                    <span class="logo-text">YN</span>
+                </a>
+                
+                <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" id="hamburgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#experience" class="nav-link">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#certifications" class="nav-link">Certifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link nav-cta">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Your Full Name</h1>
+                    <p class="hero-subtitle">IT Student & Junior Network Engineer</p>
+                    <p class="hero-description">
+                        Passionate about network infrastructure, cybersecurity, and building scalable IT solutions. 
+                        Experienced with enterprise systems and hands-on laboratory work.
+                    </p>
+
+                    <!-- Tech Badges -->
+                    <div class="tech-badges">
+                        <span class="badge">Networking</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">SAP HANA</span>
+                        <span class="badge">Cisco</span>
+                        <span class="badge">Linux</span>
+                    </div>
+
+                    <!-- CTAs -->
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Download CV</a>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" 
+                           aria-label="LinkedIn Profile" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" 
+                           aria-label="GitHub Profile" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:your.email@example.com" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image Placeholder -->
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="60" r="40" fill="#FFB6C1" opacity="0.2"/>
+                            <path d="M60 140 Q100 160 140 140" stroke="#FFB6C1" stroke-width="2" fill="none" opacity="0.3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                
+                <div class="about-content">
+                    <p>
+                        I'm an IT professional with a strong foundation in network infrastructure, systems administration, 
+                        and software development. My passion lies in designing robust, secure, and scalable solutions that 
+                        bridge the gap between business requirements and technical implementation.
+                    </p>
+
+                    <p>
+                        With hands-on experience in enterprise systems like SAP HANA, network equipment from Cisco and Huawei, 
+                        and modern programming practices, I'm committed to continuous learning and staying current with industry trends.
+                    </p>
+
+                    <p>
+                        I'm actively seeking internship or junior-level opportunities where I can contribute meaningfully to a team, 
+                        learn from experienced professionals, and make a real impact on business objectives.
+                    </p>
+
+                    <p>
+                        Outside of work, I enjoy contributing to open-source projects, exploring emerging technologies, and 
+                        collaborating with peers on challenging technical problems.
+                    </p>
+
+                    <div class="availability">
+                        <span class="availability-badge">Available for Internships & Junior Roles</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+
+                <div class="skills-grid">
+                    <!-- Networking -->
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Networking</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">Cisco IOS / CCNA Concepts</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 80%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">Huawei eNSP</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 75%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">TCP/IP & Network Design</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">VLANs & Routing Protocols</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 78%"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Programming -->
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Programming</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">Python</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 82%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">JavaScript / HTML / CSS</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 80%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">C / C++</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 70%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">SQL & Databases</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 76%"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Platforms -->
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Tools & Platforms</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name">Git & GitHub</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">Docker & Containerization</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 72%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">Linux & Unix</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 80%"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="skill-name">SAP HANA Basics</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 68%"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Soft Skills</h3>
+                        <div class="soft-skills-chips">
+                            <span class="chip">Problem Solving</span>
+                            <span class="chip">Team Collaboration</span>
+                            <span class="chip">Communication</span>
+                            <span class="chip">Project Management</span>
+                            <span class="chip">Technical Writing</span>
+                            <span class="chip">Critical Thinking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">A selection of my recent work and capstone projects</p>
+
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project-1-placeholder.png" alt="Network Infrastructure Design project">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Enterprise Network Infrastructure Design</h3>
+                            <p class="project-description">
+                                Designed and implemented a multi-site network topology using Cisco and Huawei equipment, 
+                                including VLANs, routing protocols (OSPF/BGP), and network security measures.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Cisco IOS</span>
+                                <span class="tech-badge">Huawei eNSP</span>
+                                <span class="tech-badge">OSPF</span>
+                                <span class="tech-badge">Network Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourprofile/network-design" target="_blank" rel="noopener noreferrer" 
+                                   class="project-link">GitHub Repo</a>
+                                <button class="project-link project-details-btn" aria-label="View project details">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project-2-placeholder.png" alt="Python Automation Tool project">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Network Automation & Monitoring Tool</h3>
+                            <p class="project-description">
+                                Built a Python-based tool for automated network device configuration, health monitoring, 
+                                and reporting. Integrated with SNMP and REST APIs for real-time data collection.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">SNMP</span>
+                                <span class="tech-badge">REST APIs</span>
+                                <span class="tech-badge">Data Analysis</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourprofile/network-automation" target="_blank" rel="noopener noreferrer" 
+                                   class="project-link">GitHub Repo</a>
+                                <button class="project-link project-details-btn" aria-label="View project details">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project-3-placeholder.png" alt="Web Application project">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Responsive Web Dashboard</h3>
+                            <p class="project-description">
+                                Developed a full-stack web application for IT asset management and tracking. 
+                                Features real-time data visualization, user authentication, and responsive design.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">JavaScript</span>
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">SQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourprofile/it-dashboard" target="_blank" rel="noopener noreferrer" 
+                                   class="project-link">GitHub Repo</a>
+                                <button class="project-link project-details-btn" aria-label="View project details">Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 4 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project-4-placeholder.png" alt="SAP HANA Capstone project">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">SAP HANA Database Optimization</h3>
+                            <p class="project-description">
+                                Capstone project: Optimized SAP HANA database performance through query tuning, 
+                                index management, and data model refinement. Achieved 40% improvement in query execution time.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">SAP HANA</span>
+                                <span class="tech-badge">SQL</span>
+                                <span class="tech-badge">Database Design</span>
+                                <span class="tech-badge">Performance Tuning</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/yourprofile/sap-hana-project" target="_blank" rel="noopener noreferrer" 
+                                   class="project-link">GitHub Repo</a>
+                                <button class="project-link project-details-btn" aria-label="View project details">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2 class="section-title">Experience & Education</h2>
+
+                <div class="experience-grid">
+                    <!-- Experience Column -->
+                    <div class="experience-column">
+                        <h3 class="experience-subtitle">Professional Experience</h3>
+
+                        <div class="timeline">
+                            <!-- Experience Entry 1 -->
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h4 class="timeline-title">Network Support Technician</h4>
+                                    <p class="timeline-company">Tech Solutions Inc. <span class="timeline-date">Jan 2024 – Present</span></p>
+                                    <ul class="timeline-bullets">
+                                        <li>Provide Tier-1 and Tier-2 technical support for 200+ network devices across 5 office locations</li>
+                                        <li>Troubleshot connectivity issues using packet analysis tools (Wireshark) and SNMP monitoring</li>
+                                        <li>Documented network changes and maintained device inventory in centralized repository</li>
+                                        <li>Collaborated with network engineers on infrastructure upgrades and security patches</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Experience Entry 2 -->
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h4 class="timeline-title">IT Intern - Systems & Networking</h4>
+                                    <p class="timeline-company">Enterprise Corp <span class="timeline-date">May 2023 – Dec 2023</span></p>
+                                    <ul class="timeline-bullets">
+                                        <li>Assisted in setup and configuration of Cisco switches and routers in production environment</li>
+                                        <li>Implemented VLAN segmentation for improved network security and performance</li>
+                                        <li>Created technical documentation and network diagrams for knowledge base</li>
+                                        <li>Participated in lab exercises with Huawei eNSP simulator and advanced routing protocols</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Experience Entry 3 -->
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h4 class="timeline-title">Junior Help Desk Technician</h4>
+                                    <p class="timeline-company">StartUp Tech <span class="timeline-date">Jun 2022 – Apr 2023</span></p>
+                                    <ul class="timeline-bullets">
+                                        <li>Resolved 50+ daily user support tickets across various technical issues</li>
+                                        <li>Provided remote and on-site technical support to end users</li>
+                                        <li>Gained hands-on experience with Windows, macOS, and Linux systems</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education Column -->
+                    <div class="experience-column">
+                        <h3 class="experience-subtitle">Education</h3>
+
+                        <div class="timeline">
+                            <!-- Education Entry 1 -->
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h4 class="timeline-title">Bachelor of Science in Information Technology</h4>
+                                    <p class="timeline-company">State University <span class="timeline-date">Aug 2020 – Present</span></p>
+                                    <ul class="timeline-bullets">
+                                        <li>GPA: 3.8/4.0 | Dean's List (4 consecutive semesters)</li>
+                                        <li>Relevant Coursework: Network Design, Database Systems, Systems Administration, Cybersecurity</li>
+                                        <li>Capstone Project: SAP HANA Database Optimization (currently in progress)</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Education Entry 2 -->
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h4 class="timeline-title">Associate Degree in Computer Networking</h4>
+                                    <p class="timeline-company">Community College <span class="timeline-date">Aug 2018 – May 2020</span></p>
+                                    <ul class="timeline-bullets">
+                                        <li>Completed foundational networking and systems administration courses</li>
+                                        <li>Hands-on laboratory experience with Cisco IOS and network simulation</li>
+                                        <li>Completed fundamentals of ethical hacking course</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications">
+            <div class="container">
+                <h2 class="section-title">Professional Certifications</h2>
+                <p class="section-subtitle">Validated credentials demonstrating technical expertise</p>
+
+                <div class="certifications-grid">
+                    <!-- Certification Card 1 -->
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="48" fill="#FFB6C1" opacity="0.2" stroke="#FF7A9A" stroke-width="2"/>
+                                <path d="M30 50 L45 65 L70 35" stroke="#FF7A9A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-name">Ethical Hacking Fundamentals</h3>
+                            <p class="cert-issuer">State University</p>
+                            <p class="cert-date">Completed: March 2023</p>
+                            <button class="cert-button" data-cert="cert1" aria-label="View Ethical Hacking Fundamentals certificate details">
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Certification Card 2 -->
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="48" fill="#FFB6C1" opacity="0.2" stroke="#FF7A9A" stroke-width="2"/>
+                                <path d="M35 55 Q50 70 65 55" stroke="#FF7A9A" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                <circle cx="50" cy="40" r="5" fill="#FF7A9A"/>
+                            </svg>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-name">SAP HANA Database Administration</h3>
+                            <p class="cert-issuer">SAP Learning Hub</p>
+                            <p class="cert-date">Completed: September 2023</p>
+                            <button class="cert-button" data-cert="cert2" aria-label="View SAP HANA certification details">
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Certification Card 3 -->
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="48" fill="#FFB6C1" opacity="0.2" stroke="#FF7A9A" stroke-width="2"/>
+                                <rect x="30" y="35" width="40" height="30" rx="2" fill="none" stroke="#FF7A9A" stroke-width="2"/>
+                                <line x1="35" y1="45" x2="65" y2="45" stroke="#FF7A9A" stroke-width="1.5"/>
+                                <line x1="35" y1="52" x2="65" y2="52" stroke="#FF7A9A" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-name">Huawei Networking Fundamentals</h3>
+                            <p class="cert-issuer">Huawei Academy</p>
+                            <p class="cert-date">Completed: July 2023</p>
+                            <button class="cert-button" data-cert="cert3" aria-label="View Huawei certification details">
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Awards Section -->
+        <section id="achievements" class="achievements">
+            <div class="container">
+                <h2 class="section-title">Achievements & Awards</h2>
+
+                <div class="achievements-list">
+                    <div class="achievement-item">
+                        <div class="achievement-icon">🏆</div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Dean's List Scholar</h3>
+                            <p class="achievement-description">Recognized for academic excellence (GPA 3.8+) for four consecutive semesters</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-item">
+                        <div class="achievement-icon">🥇</div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Network Design Competition - 2nd Place</h3>
+                            <p class="achievement-description">Awarded for innovative network topology design at Regional IT Conference 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-item">
+                        <div class="achievement-icon">💡</div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Capstone Project Excellence Award</h3>
+                            <p class="achievement-description">Recognized for outstanding performance optimization project achieving 40% improvement metrics</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-item">
+                        <div class="achievement-icon">🤝</div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Peer Mentorship Recognition</h3>
+                            <p class="achievement-description">Commended for helping 8+ junior students master networking concepts and lab exercises</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-item">
+                        <div class="achievement-icon">📚</div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Technical Scholarship</h3>
+                            <p class="achievement-description">Awarded $5,000 merit-based scholarship for demonstrated excellence in IT education</p>
+                        </div>
+                    </div>
+
+                    <div class="achievement-item">
+                        <div class="achievement-icon">🔐</div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Cybersecurity Internship Winner</h3>
+                            <p class="achievement-description">Selected from 200+ applicants for competitive cybersecurity-focused internship program</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">I'm always open to discussing new opportunities, projects, and collaborations</p>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p class="hire-note">
+                            I'm actively seeking internship and junior-level positions in IT operations, network engineering, 
+                            and systems administration. Feel free to reach out!
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-label">Email:</span>
+                                <a href="mailto:your.email@example.com" class="contact-value">your.email@example.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-label">LinkedIn:</span>
+                                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="contact-value">
+                                    linkedin.com/in/yourprofile
+                                </a>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-label">GitHub:</span>
+                                <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" class="contact-value">
+                                    github.com/yourprofile
+                                </a>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-label">Location:</span>
+                                <span class="contact-value">City, State</span>
+                            </div>
+                        </div>
+
+                        <a href="assets/resume.pdf" download class="btn btn-primary btn-download" aria-label="Download CV">
+                            📥 Download CV
+                        </a>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name <span aria-label="required">*</span></label>
+                                <input type="text" id="name" name="name" class="form-input" required aria-required="true">
+                                <span class="form-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email <span aria-label="required">*</span></label>
+                                <input type="email" id="email" name="email" class="form-input" required aria-required="true">
+                                <span class="form-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject <span aria-label="required">*</span></label>
+                                <input type="text" id="subject" name="subject" class="form-input" required aria-required="true">
+                                <span class="form-error" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message <span aria-label="required">*</span></label>
+                                <textarea id="message" name="message" class="form-textarea" rows="5" required aria-required="true"></textarea>
+                                <span class="form-error" role="alert"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                            <p class="form-note">Note: Contact form is configured with Formspree. Update the action URL in the form element.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="footer-copyright">&copy; 2024 Your Full Name. All rights reserved.</p>
+                </div>
+                <div class="footer-section">
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <p class="footer-credit">Built with care | Hosted on GitHub Pages</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Certificate Details Modal -->
+    <div id="certModal" class="modal" aria-hidden="true" aria-labelledby="certModalTitle">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div id="certModalBody">
+                <!-- Content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Details Modal -->
+    <div id="projectModal" class="modal" aria-hidden="true" aria-labelledby="projectModalTitle">
+        <div class="modal-content modal-lg">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div id="projectModalBody">
+                <!-- Content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
