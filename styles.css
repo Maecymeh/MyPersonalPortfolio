@@ -330,6 +330,32 @@ a {
     max-width: 500px;
 }
 
+/* Hero Image Styling - Add this after the .image-placeholder section (around line 506) */
+.hero-profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+    border: 3px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition-normal);
+}
+
+.hero-profile-image:hover {
+    transform: scale(1.02);
+    box-shadow: var(--shadow-xl);
+}
+
+/* Update the .hero-image to work with actual images */
+.hero-image {
+    animation: slideInRight 0.8s ease-out;
+    width: 100%;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .tech-badges {
     display: flex;
     flex-wrap: wrap;
